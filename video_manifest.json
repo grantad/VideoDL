@@ -1,0 +1,417 @@
+[
+    {
+        "course": "Find Ideas and Start Building",
+        "course_slug": "d779f49a",
+        "module": "Workshop",
+        "lesson": "Workshop: Find, Validate and Build a Startup in 1h",
+        "youtube_ids": [
+            "gS1o_VlIBxI",
+            "TvteZwqr8tc",
+            "k0bw1212tmQ"
+        ]
+    },
+    {
+        "course": "Vibe Coding",
+        "course_slug": "0d03eaa5",
+        "module": "Vibe Code Camp",
+        "lesson": "1.0 - Intro",
+        "youtube_ids": [
+            "0TBhC1VqaFw"
+        ]
+    },
+    {
+        "course": "Vibe Coding",
+        "course_slug": "0d03eaa5",
+        "module": "The Stack",
+        "lesson": "2.1 - Setup",
+        "youtube_ids": [
+            "gIYSoSZbQ4I"
+        ]
+    },
+    {
+        "course": "Vibe Coding",
+        "course_slug": "0d03eaa5",
+        "module": "The Stack",
+        "lesson": "2.2 - Backend",
+        "youtube_ids": [
+            "Q05kpDmWs5o"
+        ]
+    },
+    {
+        "course": "Vibe Coding",
+        "course_slug": "0d03eaa5",
+        "module": "The Stack",
+        "lesson": "2.3 - Frontend",
+        "youtube_ids": [
+            "0CJo2easBFY"
+        ]
+    },
+    {
+        "course": "Vibe Coding",
+        "course_slug": "0d03eaa5",
+        "module": "The Stack",
+        "lesson": "2.4 - Database",
+        "youtube_ids": [
+            "0h51HagpoNQ"
+        ]
+    },
+    {
+        "course": "Vibe Coding",
+        "course_slug": "0d03eaa5",
+        "module": "Advanced",
+        "lesson": "3.0 - Context Engineering",
+        "youtube_ids": [
+            "7wFOyE9Wcd0"
+        ]
+    },
+    {
+        "course": "Vibe Coding",
+        "course_slug": "0d03eaa5",
+        "module": "Advanced",
+        "lesson": "4.1 - Subagents",
+        "youtube_ids": [
+            "ihrAOZCH_Nw"
+        ]
+    },
+    {
+        "course": "Vibe Coding",
+        "course_slug": "0d03eaa5",
+        "module": "Advanced",
+        "lesson": "4.2 - Setup & Test",
+        "youtube_ids": [
+            "lTnJ2QayPmw"
+        ]
+    },
+    {
+        "course": "Vibe Coding",
+        "course_slug": "0d03eaa5",
+        "module": "Advanced",
+        "lesson": "5.0 - Composio",
+        "youtube_ids": [
+            "sLsqO_rdCHs"
+        ]
+    },
+    {
+        "course": "Vibe Coding",
+        "course_slug": "0d03eaa5",
+        "module": "Advanced",
+        "lesson": "6.0 - Multi-Agent",
+        "youtube_ids": [
+            "RNTgUWZT-40"
+        ]
+    },
+    {
+        "course": "Vibe Coding",
+        "course_slug": "0d03eaa5",
+        "module": "Advanced",
+        "lesson": "7.0 - Auth & Database",
+        "youtube_ids": [
+            "06ij6hW06SU"
+        ]
+    },
+    {
+        "course": "Vibe Coding",
+        "course_slug": "0d03eaa5",
+        "module": "Workshops",
+        "lesson": "Workshops",
+        "youtube_ids": [
+            "kf8_oRiAV00",
+            "5kGwZJ99XH4",
+            "uUpyQGu60vs",
+            "4j_u8B7cndE",
+            "AbJnddvC8HY",
+            "FK8nXBLlHMQ",
+            "RZ5sOa1pR_g",
+            "GM1Rd07ibb8",
+            "gwA7Fg1up64",
+            "x3xv3LGx3Bk"
+        ]
+    },
+    {
+        "course": "Expert Workshops",
+        "course_slug": "eec77865",
+        "module": "Expert Sessions",
+        "lesson": "Expert Workshop Collection",
+        "youtube_ids": [
+            "v-f5WXkceCU",
+            "l7dlqafZpK4",
+            "zRIRk9wVKPo",
+            "4R9pKyTxp30",
+            "NtuXbB9G0Vw",
+            "br8cfU9BGNM",
+            "jyGXw_9oQok",
+            "9AO-azTyPeU",
+            "B_4NemYlfCg"
+        ]
+    },
+    {
+        "course": "ACP: The Audience",
+        "course_slug": "6ad0c38d",
+        "module": "Audience Framework",
+        "lesson": "Defining & Discovering Your Audience",
+        "youtube_ids": [
+            "x707WZd-l9s"
+        ]
+    },
+    {
+        "course": "ACP: The Audience",
+        "course_slug": "6ad0c38d",
+        "module": "Audience Framework",
+        "lesson": "Building Your Audience",
+        "youtube_ids": [
+            "oaFZNFr6a9o"
+        ]
+    },
+    {
+        "course": "ACP: The Audience",
+        "course_slug": "6ad0c38d",
+        "module": "Audience Framework",
+        "lesson": "Audience Engagement",
+        "youtube_ids": [
+            "wWZuiK5w088"
+        ]
+    },
+    {
+        "course": "ACP: The Audience",
+        "course_slug": "6ad0c38d",
+        "module": "Audience Framework",
+        "lesson": "Audience Monetization",
+        "youtube_ids": [
+            "YxcTso1gpHc"
+        ]
+    },
+    {
+        "course": "ACP: The Audience",
+        "course_slug": "6ad0c38d",
+        "module": "Audience Framework",
+        "lesson": "Audience Growth Tactics",
+        "youtube_ids": [
+            "fVWu6Lu8AtE"
+        ]
+    },
+    {
+        "course": "ACP: The Audience",
+        "course_slug": "6ad0c38d",
+        "module": "Audience Framework",
+        "lesson": "Audience Systems",
+        "youtube_ids": [
+            "SwhFMDluQjo"
+        ]
+    },
+    {
+        "course": "ACP: The Community",
+        "course_slug": "7d5ae1af",
+        "module": "Community Framework",
+        "lesson": "Community Foundations",
+        "youtube_ids": [
+            "_uPRruLfZoU"
+        ]
+    },
+    {
+        "course": "ACP: The Community",
+        "course_slug": "7d5ae1af",
+        "module": "Community Framework",
+        "lesson": "Community Building",
+        "youtube_ids": [
+            "89UPoGTB2SA"
+        ]
+    },
+    {
+        "course": "ACP: The Community",
+        "course_slug": "7d5ae1af",
+        "module": "Community Framework",
+        "lesson": "Community Engagement",
+        "youtube_ids": [
+            "4UspFNWytZI"
+        ]
+    },
+    {
+        "course": "ACP: The Community",
+        "course_slug": "7d5ae1af",
+        "module": "Community Framework",
+        "lesson": "Community Growth",
+        "youtube_ids": [
+            "A828tYXVlnk"
+        ]
+    },
+    {
+        "course": "ACP: The Community",
+        "course_slug": "7d5ae1af",
+        "module": "Community Framework",
+        "lesson": "Community Monetization",
+        "youtube_ids": [
+            "BEEHbVedT9k"
+        ]
+    },
+    {
+        "course": "ACP: The Product",
+        "course_slug": "585908b9",
+        "module": "Product Framework",
+        "lesson": "Product Foundations",
+        "youtube_ids": [
+            "92AyzppIBPc"
+        ]
+    },
+    {
+        "course": "ACP: The Product",
+        "course_slug": "585908b9",
+        "module": "Product Framework",
+        "lesson": "Product Development",
+        "youtube_ids": [
+            "3dDeSpxIeNU"
+        ]
+    },
+    {
+        "course": "ACP: The Product",
+        "course_slug": "585908b9",
+        "module": "Product Framework",
+        "lesson": "Product Launch",
+        "youtube_ids": [
+            "J4gSPFIKvHo"
+        ]
+    },
+    {
+        "course": "ACP: The Product",
+        "course_slug": "585908b9",
+        "module": "Product Framework",
+        "lesson": "Product Scaling",
+        "youtube_ids": [
+            "WMh1ClLWGto"
+        ]
+    },
+    {
+        "course": "ACP: The Product",
+        "course_slug": "585908b9",
+        "module": "Product Framework",
+        "lesson": "Product Optimization",
+        "youtube_ids": [
+            "OIyDvCO-NE0"
+        ]
+    },
+    {
+        "course": "ACP: The Product",
+        "course_slug": "585908b9",
+        "module": "Product Framework",
+        "lesson": "Product Monetization",
+        "youtube_ids": [
+            "m0h01r5aRl4"
+        ]
+    },
+    {
+        "course": "Monetize The Empire",
+        "course_slug": "ddbdc1f0",
+        "module": "Monetization",
+        "lesson": "Why I like Paid Communities",
+        "youtube_ids": [
+            "HhnLP_XVtIA"
+        ]
+    },
+    {
+        "course": "Monetize The Empire",
+        "course_slug": "ddbdc1f0",
+        "module": "Monetization",
+        "lesson": "Preparing for Paid Community",
+        "youtube_ids": [
+            "F8_CM77THVE"
+        ]
+    },
+    {
+        "course": "Monetize The Empire",
+        "course_slug": "ddbdc1f0",
+        "module": "Monetization",
+        "lesson": "Irresistible Offer",
+        "youtube_ids": [
+            "543190PkQeg"
+        ]
+    },
+    {
+        "course": "Monetize The Empire",
+        "course_slug": "ddbdc1f0",
+        "module": "Monetization",
+        "lesson": "Crafting Offer",
+        "youtube_ids": [
+            "XVo4MErX6cs"
+        ]
+    },
+    {
+        "course": "Monetize The Empire",
+        "course_slug": "ddbdc1f0",
+        "module": "Monetization",
+        "lesson": "Additional Sessions",
+        "youtube_ids": [
+            "s2wLtMxapHw",
+            "52GKP7VrBl8",
+            "JLN1CKICHsM",
+            "7lwOhsEfrGE"
+        ]
+    },
+    {
+        "course": "Automate Your Business",
+        "course_slug": "3b1a501a",
+        "module": "Getting Started",
+        "lesson": "The Basics - Installing Automations",
+        "youtube_ids": [
+            "YOUcp5d6piQ"
+        ]
+    },
+    {
+        "course": "Automate Your Business",
+        "course_slug": "3b1a501a",
+        "module": "Marketing and Sales",
+        "lesson": "Lead Gen Robot",
+        "youtube_ids": [
+            "yxmcy_Fi1Sw"
+        ]
+    },
+    {
+        "course": "Automate Your Business",
+        "course_slug": "3b1a501a",
+        "module": "Marketing and Sales",
+        "lesson": "Sales Assistant",
+        "youtube_ids": [
+            "oC16IUMOmzo"
+        ]
+    },
+    {
+        "course": "Automate Your Business",
+        "course_slug": "3b1a501a",
+        "module": "Marketing and Sales",
+        "lesson": "Instagram Captions Robot",
+        "youtube_ids": [
+            "cbTofehw0FI"
+        ]
+    },
+    {
+        "course": "Automate Your Business",
+        "course_slug": "3b1a501a",
+        "module": "Marketing and Sales",
+        "lesson": "YouTube Title & Thumbnail Analyzer",
+        "youtube_ids": [
+            "YXBbTKJvHM0"
+        ]
+    },
+    {
+        "course": "Automate Your Business",
+        "course_slug": "3b1a501a",
+        "module": "Human Resources",
+        "lesson": "HR Automations",
+        "youtube_ids": [
+            "d_g9tzFpo0g"
+        ]
+    },
+    {
+        "course": "Automate Your Business",
+        "course_slug": "3b1a501a",
+        "module": "Productivity",
+        "lesson": "Productivity Automations",
+        "youtube_ids": [
+            "so-7SXgrwSE",
+            "5COiNqj387U",
+            "Q4zO9Y85RYI",
+            "GfB8BvQ5YNw",
+            "2YojVrgxEmM",
+            "DP7dBgVjHp8",
+            "OeMEfXzVNv8"
+        ]
+    }
+]

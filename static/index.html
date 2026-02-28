@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transcript Explorer — Startup Empire</title>
+  <meta name="description" content="Search and explore video transcripts from the Startup Empire classroom.">
+  <link rel="stylesheet" href="/static/styles.css">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔮</text></svg>">
+</head>
+
+<body>
+  <!-- Ambient Background -->
+  <div class="ambient-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-inner">
+        <a class="logo" href="#">
+          <div class="logo-icon">🔮</div>
+          <span class="logo-text">Transcript Explorer</span>
+          <span class="logo-badge">AI</span>
+        </a>
+        <nav class="nav-tabs">
+          <button class="nav-tab active" data-tab="search" onclick="switchTab('search')">
+            <span class="icon">🔍</span> Search
+          </button>
+          <button class="nav-tab" data-tab="courses" onclick="switchTab('courses')">
+            <span class="icon">📚</span> Courses
+          </button>
+          <button class="nav-tab" data-tab="stats" onclick="switchTab('stats')">
+            <span class="icon">📊</span> Stats
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+      <!-- Search Tab -->
+      <div id="tab-search" class="tab-content">
+        <div class="search-hero">
+          <h1 class="search-title">Explore Your Transcripts</h1>
+          <p class="search-subtitle">Semantic search across all Startup Empire video lessons</p>
+        </div>
+
+        <div class="search-container">
+          <div class="search-bar">
+            <span class="search-icon">🔍</span>
+            <input type="text" class="search-input" id="searchInput"
+              placeholder="Ask anything about the course content..." autocomplete="off">
+            <div class="search-filters">
+              <select class="filter-select" id="courseFilter">
+                <option value="all">All Courses</option>
+              </select>
+              <button class="search-btn" onclick="performSearch()">
+                Search
+              </button>
+            </div>
+          </div>
+
+          <div class="suggested-queries" id="suggestedQueries">
+            <button class="suggested-query" onclick="quickSearch('how to set up a backend')">Backend setup</button>
+            <button class="suggested-query" onclick="quickSearch('context engineering')">Context engineering</button>
+            <button class="suggested-query" onclick="quickSearch('vibe coding with AI')">Vibe coding</button>
+            <button class="suggested-query" onclick="quickSearch('how to validate a startup idea')">Validate
+              ideas</button>
+            <button class="suggested-query" onclick="quickSearch('multi-agent architecture')">Multi-agent</button>
+            <button class="suggested-query" onclick="quickSearch('authentication and database setup')">Auth &
+              DB</button>
+          </div>
+        </div>
+
+        <div id="searchResults"></div>
+      </div>
+
+      <!-- Courses Tab -->
+      <div id="tab-courses" class="tab-content" style="display:none">
+        <h2 class="section-title">📚 Course Library</h2>
+        <div id="coursesList"></div>
+      </div>
+
+      <!-- Stats Tab -->
+      <div id="tab-stats" class="tab-content" style="display:none">
+        <h2 class="section-title">📊 Database Overview</h2>
+        <div id="statsContent"></div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Transcript Modal -->
+  <div class="modal-overlay" id="transcriptModal" onclick="closeModal(event)">
+    <div class="modal" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <span class="modal-title" id="modalTitle">Full Transcript</span>
+        <button class="modal-close" onclick="closeModal()">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+
+</html>
